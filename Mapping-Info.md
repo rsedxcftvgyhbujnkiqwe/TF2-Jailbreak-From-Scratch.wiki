@@ -41,3 +41,7 @@ There are 3 supported LR spawns:
 On the respective days, qualifying players will be teleported to the origin of the named relay. More specifically, when the map is loaded, the coordinates of the relay are checked once and saved. They currently cannot be moved.
 
 Server owners may also override the location of these spawns in the `jbfs/maps.cfg` config file, in the case that your map does not have one or any of the listed relays.
+
+## Extra info
+
+1. When player ammo is removed, for the pomson/cow mangler/righteous bison the weapon does not have it's ammo removed, instead the weapon is simply dereferenced and removed from `m_hMyWeapons`. If you have any games which give ammo to players, keep this in mind and also dereference it later if said game removes ammo afterwards.
