@@ -42,6 +42,30 @@ On the respective days, qualifying players will be teleported to the origin of t
 
 Server owners may also override the location of these spawns in the `jbfs/maps.cfg` config file, in the case that your map does not have one or any of the listed relays.
 
+## VScript Integration
+
+There are a few ways in which the plugin integrates with vscript.
+
+First, if this plugin is loaded and vscript integration is enabled, the variable `jbplugin` will be present in the root table, and will be set to `JBFS`. This is so that your script can run logic conditionally only if the plugin is actually loaded, and not fail if a different jailbreak plugin is loaded.
+
+### Exposed functions
+
+#### GetWarden
+The `GetWarden` function is set in the root table. When called, it returns the userid of the current warden, or 0 if there is no warden.
+
+Syntax: `warden = GetWarden()`
+
+### Game Events
+There are a few events defined that you can hook off of by defining a function named `OnScriptEvent_<event_name>`
+
+#### JB_OnWarday
+Fired when an LR Warday is activated. 
+#### JB_OnSetWarden
+Fired when the Warden is set. Sends the userid of the new warden as the parameter `warden`
+#### JB_OnRemoveWarden
+Fired when the Warden is removed. Sends the userid of the removed warden as the parameter `warden`
+
+
 ## Extra info
 
 1. When player ammo is removed, for the pomson/cow mangler/righteous bison the weapon does not have it's ammo removed, instead the weapon is simply dereferenced and removed from `m_hMyWeapons`. If you have any games which give ammo to players, keep this in mind and also dereference it later if said game removes ammo afterwards.
