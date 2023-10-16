@@ -9,3 +9,33 @@ This plugin allows maps to have their own, map specific LRs.
 3. Your custom LR will show up in the LR menu as 'My Custom LR'
 
 Unfortunately due to technical limitations, vscript (probably) can't be called directly. This is a good workaround. If your LR is vscript based, simple make the relay call a RunScriptCode in order to activate.
+
+## Cell Doors
+JBFS will look for a variety of cell door types.
+
+By default, it will search for the entity `cell_door`, and whenever the doors are opened, it will attempt to call it.
+
+Supported door types are: 
+```
+func_door
+func_door_rotating
+logic_relay
+func_breakable
+```
+In the case of logic_relay, it will be sent the `Trigger` output on open **and** close. If your doors use a logic relay, I suggest working with a `logic_branch` and calling it from the relay in order to allow both opening and closing from the same relay.
+
+In the case of func_breakable, when the doors are opened they will be issued the `Break` output, and nothing will happen on close. It may be easier to control this with a logic relay if you so choose.
+
+Server owners may also override the name of the cell doors in the `jbfs/maps.cfg` config file, in the case that your map does not have the door named `cell_door`.
+
+## LR Spawns
+JBFS has a system to allow maps to set a default spawn for LR days.
+
+There are 3 supported LR spawns:
+1. Freeday Spawn (`logic_relay` named `lrspawn_freeday`)
+2. Red Warday Spawn (`logic_relay` named `lrspawn_red`)
+3. Blue Warday Spawn (`logic_relay` named `lrspawn_blue`)
+
+On the respective days, qualifying players will be teleported to the origin of the named relay. More specifically, when the map is loaded, the coordinates of the relay are checked once and saved. They currently cannot be moved.
+
+Server owners may also override the location of these spawns in the `jbfs/maps.cfg` config file, in the case that your map does not have one or any of the listed relays.
