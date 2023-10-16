@@ -60,12 +60,36 @@ There are a few events defined that you can hook off of by defining a function n
 
 #### JB_OnWarday
 Fired when an LR Warday is activated. 
+
+Example:
+```
+//fired when a warday begins
+function OnScriptEvent_JB_OnWarday()
+{
+}
+```
 #### JB_OnSetWarden
-Fired when the Warden is set. Sends the userid of the new warden as the parameter `warden`
+Fired when the Warden is set. Sends the userid of the new warden in a table as the parameter `warden`
+
+Example:
+```
+//fired when a warden is set
+function OnScriptEvent_JB_OnSetWarden(params)
+{
+    printl(params.warden)
+}
+```
 #### JB_OnRemoveWarden
-Fired when the Warden is removed. Sends the userid of the removed warden as the parameter `warden`
+Fired when the Warden is removed. Sends the userid of the removed warden in a table as the parameter `warden`
 
-
+Example:
+```
+//fired when a warden is removed
+function OnScriptEvent_JB_OnRemoveWarden(params)
+{
+    printl(params.warden)
+}
+```
 ## Extra info
 
 1. When player ammo is removed, for the pomson/cow mangler/righteous bison the weapon does not have it's ammo removed, instead the weapon is simply dereferenced and removed from `m_hMyWeapons`. If you have any games which give ammo to players, keep this in mind and also dereference it later if said game removes ammo afterwards.
