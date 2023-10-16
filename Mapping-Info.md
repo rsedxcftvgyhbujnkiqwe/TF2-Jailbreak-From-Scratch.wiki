@@ -1,6 +1,8 @@
 ## Introduction
 JBFS Features a lot of useful integrations between the map and the plugin. This page contains all you need to know as a mapper.
 
+`logic_relay` is used many times, because it is an entity which can have an origin and an angle, but it does not consume any edicts (which are usually heavily used in jailbreak)
+
 ## Custom LRs
 This plugin allows maps to have their own, map specific LRs.
 
