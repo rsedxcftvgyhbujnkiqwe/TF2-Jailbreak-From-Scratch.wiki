@@ -93,3 +93,4 @@ function OnScriptEvent_JB_OnRemoveWarden(params)
 ## Extra info
 
 1. When player ammo is removed, for the pomson/cow mangler/righteous bison the weapon does not have it's ammo removed, instead the weapon is simply dereferenced and removed from `m_hMyWeapons`. If you have any games which give ammo to players, keep this in mind and also dereference it later if said game removes ammo afterwards.
+2. There are many parts of the plugin (config based) that function based on when a player acquires ammo. This is done by checking if a player touches an ammo box. It can enable things like weapons such at the jarate, or it could even enable a scout to double jump. If your map gives players ammo for a game, it would be advised to **not** do it by spawning ammo kits, but instead doing it through vscript.
