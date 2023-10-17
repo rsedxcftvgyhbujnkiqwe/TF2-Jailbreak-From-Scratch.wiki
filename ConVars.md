@@ -226,4 +226,109 @@ Default = 2
 Min = 0
 Max = 7
 ```
+### RedBuildWarday
+```
+sm_jbfs_wardaybuildred
 
+If, on warday, and PDA is available, red engineers can build ALL buildings.
+0 = No
+1 = Yes
+
+Default = 1
+```
+### BlueBuildWarday
+```
+sm_jbfs_wardaybuildbuild
+
+If, on warday, and PDA is available, blue engineers can build ALL buildings.
+0 = No
+1 = Yes
+
+Default = 1
+```
+### KillDroppedWeapon
+```
+sm_jbfs_killdroppedweapons
+
+Kill dropped weapons?
+Prevents reds from picking up a guard's weapon that contains ammo
+0 = No
+1 = Yes
+
+Default = 1
+```
+### KillDroppedAmmo
+```
+sm_jbfs_killdroppedammo
+
+Kill dropped ammo packs?
+Prevents reds from picking up ammo kits from slain guards
+0 = No
+1 = Yes
+
+Default = 1
+```
+### KillPointServerCMD
+```
+sm_jbfs_killpointservercmd
+
+Kill the point_servercommand entity?
+This entity allows maps to issue server commands.
+0 = No
+1 = Yes
+
+Default = 1
+```
+### AirblastImmunity
+```
+sm_jbfs_airblastimmunity
+
+Should players have immunity to the push force of airblasts?
+0 = No
+1 = Yes
+Default = 1
+```
+### DoubleJump
+```
+sm_jbfs_doublejump
+
+Can scouts double-jump?
+0 = No (applies to all)
+1 = With ammo (blues can by default, reds can upon picking up ammo)
+2 = Yes (applies to all)
+
+Default = 1
+```
+### DemoCharge
+```
+sm_jbfs_democharge
+
+Can demomen charge with the shield?
+0 = No (applies to all)
+1 = With ammo (blues can by default, reds can upon picking up ammo)
+2 = Yes (applies to all)
+
+Default = 1
+```
+### Disguising
+```
+sm_jbfs_disguising
+
+Can spies, with disguise kits, disguise?
+0 = No (applies to all)
+1 = With ammo (blues can by default, reds can upon picking up ammo)
+2 = Yes (applies to all)
+
+Default = 1
+```
+### LRSetTime
+```
+sm_jbfs_lrtime
+
+Round timer will be set to this many seconds when LR is given to a prisoner
+0 disables the time setting.
+
+Default = 0
+Min = 0
+Max = 300
+```
