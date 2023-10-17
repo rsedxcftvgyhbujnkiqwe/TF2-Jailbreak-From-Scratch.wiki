@@ -12,8 +12,8 @@ The way the guardban system works, is that there is a global bool array in the m
 The include file `scripting/include/jbfs.inc` contains the natives. As you can see it is very barebones and only seeks to essentially expose the guardban array. All persistent storage, round checking, etc. will have to be done by the third party plugin.
 
 #### JBFS_AddGuardBan
-Given a client index, set their guard ban status to true
+Given a client index, set their guard ban status to true. Returns true if it was successfully set, returns false if client was already guardbanned.
 #### JBFS_RemoveGuardBan
-Given a client index, set their guard ban status to false
+Given a client index, set their guard ban status to false. Returns true if it was successfully set, returns false if client was not guardbanned.
 #### JBFS_AddGuardBan
 Given a client index, return their guard ban status
