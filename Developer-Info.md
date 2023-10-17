@@ -1,4 +1,4 @@
-Currently, I did not write this plugin with much integration in mind with other plugins, because I made it mostly for myself.
+Currently, I did not write this plugin with much integration in mind with other plugins, because I made it mostly for myself. Practically nothing within the plugin is exposed because there is no reason for it to be at the moment.
 
 ## Guard banning
 There is a currently unfinished timeout plugin (JailbreakFromScratch_Timeout.sp) which is meant to be a round-based guardban system. I got bored and stopped when I realized it would have to account for players disconnecting then reconnecting to circumvent a ban.
