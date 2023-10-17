@@ -76,7 +76,8 @@ Default = 1
 sm_jbfs_micwarden
 
 Whether to check for microphone when assigning warden.
-If yes, guards with no mic will not be randomly assigned warden, and they cannot choose to become warden.
+If yes, guards with no mic will not be randomly assigned warden,
+and they cannot choose to become warden.
 0 = No
 1 = Yes
 
@@ -148,7 +149,8 @@ sm_jbfs_removeitemone
 
 Remove anything in the item1 slot of all players.
 Note: This does not remove spellbooks/canteens.
-This does not actually seem to do much, therefore this value should be left as 1 unless there is an explicit reason
+This does not actually seem to do much,
+therefore this value should be left as 1 unless there is an explicit reason
 0 = No
 1 = Yes
 
@@ -160,7 +162,8 @@ sm_jbfs_removeitemtwo
 
 Remove anything in the item2 slot of all players.
 Note: This does not remove spellbooks/canteens.
-This does not actually seem to do much, therefore this value should be left as 1 unless there is an explicit reason
+This does not actually seem to do much,
+therefore this value should be left as 1 unless there is an explicit reason
 0 = No
 1 = Yes
 
@@ -170,7 +173,8 @@ Default = 1
 ```
 sm_jbfs_replaceweapon
 
-If a weapon is blocked (in the Warday/All sections of the weapons.cfg file), replace the weapon with the stock weapon for that slot.
+If a weapon is blocked (in the Warday/All sections of the weapons.cfg file),
+replace the weapon with the stock weapon for that slot.
 0 = No
 1 = Yes
 
@@ -180,9 +184,11 @@ Default = 1
 ```
 sm_jbfs_redbuild
 
-Which buildings can red engineers build on regular days, given that they have a PDA (removed from weapons.cfg) and they have ammo.
+Which buildings can red engineers build on regular days,
+given that they have a PDA (removed from weapons.cfg) and they have ammo.
 
-This config is a bit counter. If unfamiliar, simply add the number for each desired building together and set it to that.
+This config is a bit counter. If unfamiliar, 
+simply add the number for each desired building together and set it to that.
 0 = None
 1 = Dispenser
 2 = Teleporter
@@ -190,7 +196,7 @@ This config is a bit counter. If unfamiliar, simply add the number for each desi
 
 For example:
 3 = Dispensers & Teleporters
-5 = Diepsners & Sentries
+5 = Dispensers & Sentries
 7 = All 3 buildings
 
 Default = 2
@@ -201,9 +207,11 @@ Max = 7
 ```
 sm_jbfs_bluebuild
 
-Which buildings can blue engineers build on regular days, given that they have a PDA (removed from weapons.cfg) and they have ammo.
+Which buildings can blue engineers build on regular days,
+given that they have a PDA (removed from weapons.cfg) and they have ammo.
 
-This config is a bit counter. If unfamiliar, simply add the number for each desired building together and set it to that.
+This config is a bit counter. If unfamiliar,
+simply add the number for each desired building together and set it to that.
 0 = None
 1 = Dispenser
 2 = Teleporter
@@ -211,7 +219,7 @@ This config is a bit counter. If unfamiliar, simply add the number for each desi
 
 For example:
 3 = Dispensers & Teleporters
-5 = Diepsners & Sentries
+5 = Dispensers & Sentries
 7 = All 3 buildings
 
 Default = 2
