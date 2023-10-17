@@ -102,7 +102,8 @@ function OnPostSpawn()
 //for JBFS, it will be set to the string "JBFS"
     if ("jbplugin" in getroottable())
     {
-        printl("Plugin loaded!");
+        //will print to console: Plugin JBFS loaded!
+        printl("Plugin " + ::jbplugin + " loaded!");
         jbfs_loaded = true;
     }
 }
