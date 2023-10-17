@@ -8,7 +8,7 @@ There are 3 sections within the weapon config file.
 
 Each of these sections will do different things to the weapons you define in them.
 
-In order to define a weapon in a section, you must set a key (the exact key name is irrelevant), and then a value such that the value is the [item definition index](https://wiki.alliedmods.net/Team_fortress_2_item_definition_indexes) for the specific item. Note that for some items with skins, all skins must be banned, not just the base item.
+In order to define a weapon in a section, you must set a key (the exact key name is irrelevant. incrementing numbers are used for demonstration), and then a value such that the value is the [item definition index](https://wiki.alliedmods.net/Team_fortress_2_item_definition_indexes) for the specific item. Note that for some items with skins, all skins must be banned, not just the base item.
 
 Note that the PDA(+destruction PDA + toolbox), as well as the disguise-kit, can have their functionality disabled through convars. Therefore, if you disable or throttle them with convars, you can remove those weapons from the weapon blocker if you would like to allow players to be able to pull out said weapons, even if they can't use them. Additionally for the PDA, even if you allow them to place buildings, prisoner ammo is removed on spawn and therefore prisoners will not be able to build until they pick up ammo.
 ### Ammo
