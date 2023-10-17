@@ -90,6 +90,62 @@ function OnScriptEvent_JB_OnRemoveWarden(params)
     printl(params.warden)
 }
 ```
+### Complete VScript example
+```javascript
+ClearGameEventCallbacks()
+jbfs_loaded <- false;
+function OnPostSpawn()
+{
+//jbplugin is a variable in the root table
+//once you confirm it exists, it can be accessed
+//either with 'jbplugin' or '::jbplugin'
+//for JBFS, it will be set to the string "JBFS"
+    if ("jbplugin" in getroottable())
+    {
+        printl("Plugin loaded!");
+        jbfs_loaded = true;
+    }
+}
+function OnScriptEvent_JB_OnWarday()
+{
+//called on round start, if the current LR is a warday
+//useful for logic such as closing or opening areas
+//or removing excess entities
+    printl("Warday started!");
+}
+function OnScriptEvent_JB_OnSetWarden(params)
+{
+//called whenever the warden is set
+//params.warden will be equal to the userid of the player
+//who has become the warden
+    printl("Warden: " + params.warden);
+}
+function OnScriptEvent_JB_OnRemoveWarden(params)
+{
+//called whenever the warden is unset
+//params.warden will be equal to the userid of the player
+//who was removed from warden
+//this will often be called with the userid of 0, simply ignore
+//it in order to process properly
+    if (params.warden > 0)
+    {
+        printl("Removed warden: " + params.warden);
+    }
+}
+__CollectGameEventCallbacks(this)
+
+function ExampleFunction()
+{
+//the function GetWarden() is exposed in the root table
+//so it should be able to be called as long as the plugin is loaded.
+    if (jbfs_loaded)
+    {
+        printl("Current Warden: " + GetWarden())
+    }
+}
+
+
+```
 ## Extra info
 
 1. When player ammo is removed, for the pomson/cow mangler/righteous bison the weapon does not have it's ammo removed, instead the weapon is simply dereferenced and removed from `m_hMyWeapons`. If you have any games which give ammo to players, keep this in mind and also dereference it later if said game removes ammo afterwards.
