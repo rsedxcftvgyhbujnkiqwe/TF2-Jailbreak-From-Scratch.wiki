@@ -74,3 +74,54 @@ If the weapon is in this category, it is deleted and completely removed from the
 }
 ```
 # Map config (map.cfg)
+The map config file is a list of maps, and some values that can be tweaked for them.
+
+Note that if the plugin does not find an entry for the current map, it will attempt to create one by parsing default values from the map, then saving them to the config file automatically. 
+
+There are two main components of the map configuration:
+1. Cells
+2. LR Spawns
+
+### Cells
+The cells configuration is simply the targetname of the cell door entity. By default the plugin will attempt to look for an entity named `cell_door.` If it does not find it, or you wish to set another entity, simply write the targetname of the intended cell door entity.
+
+### LR Spawns
+The LR Spawn configurations is a list of coordinates for various LR situations.
+1. LR_Freeday_Spawn will be used when a player is granted freeday (not freeday for all!)
+2. LR_Red/Blue_Spawn will be used for LRs classified as wardays (potentially others in the future)
+
+Within each section, there is a key `enabled`. If set to 1, the plugin will use whatever the coordinates are listed during the respective LR. If set to 0, the section will be ignored and players will not be teleported during that circumstance.
+
+The plugin will automatically attempt to find spawns, which are defined by the map maker using logic_relays with names starting with `lrspawn_`. The configuration file takes precedent over the map defined spawns, as the map defined spawns are only read once upon map load and saved to config, if config is not present. 
+
+## Sample map configuration
+```c++
+"maps"
+{
+        "jb_jbfs_plugin_test"
+        {
+                "Cells"         "cell_door"
+                "LR_Freeday_Spawn"
+                {
+                        "CoordX"                "0.000000"
+                        "CoordY"                "0.000000"
+                        "CoordZ"                "24.000000"
+                        "enabled"               "1"
+                }
+                "LR_Red_Spawn"
+                {
+                        "CoordX"                "0.000000"
+                        "CoordY"                "384.000000"
+                        "CoordZ"                "24.000000"
+                        "enabled"               "1"
+                }
+                "LR_Blue_Spawn"
+                {
+                        "CoordX"                "0.000000"
+                        "CoordY"                "-384.000000"
+                        "CoordZ"                "24.000000"
+                        "enabled"               "1"
+                }
+        }
+}
+```
