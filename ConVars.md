@@ -332,3 +332,97 @@ Default = 0
 Min = 0
 Max = 300
 ```
+# Admin ConVars
+These ConVars are all bit counters for permissioning with the admin commands. If an admin command is forbidden for an admin, it will not show up in the admin warden menu.
+
+See [https://wiki.alliedmods.net/Checking_Admin_Flags_(SourceMod_Scripting)](https://wiki.alliedmods.net/Checking_Admin_Flags_(SourceMod_Scripting)) for the list of admin flag bits.
+
+### AdminWardenMenu
+```
+sm_jbfs_acmd_adminmenu
+
+Admin flags required to access the admin warden menu
+
+Default = 2
+Min = 0
+Max = 2097151
+```
+### ForceWarden
+```
+sm_jbfs_acmd_forcewarden
+
+Admin flags required to force warden
+
+Default = 2
+Min = 0
+Max = 2097151
+```
+### LockWarden
+```
+sm_jbfs_acmd_lockwarden
+
+Admin flags required to lock/unlock warden
+
+Default = 2
+Min = 0
+Max = 2097151
+```
+### JailTime
+```
+sm_jbfs_acmd_jailtime
+
+Admin flags required to change jail round time
+Default = 2
+Min = 0
+Max = 2097151
+```
+### Cells
+```
+sm_jbfs_acmd_cells
+
+Admin flags required to open/close cells
+
+Default = 2
+Min = 0
+Max = 2097151
+```
+### FriendlyFire
+```
+sm_jbfs_acmd_ff
+
+Admin flags required to toggle friendly fire
+
+Default = 2
+Min = 0
+Max = 2097151
+```
+### Collisions
+```
+sm_jbfs_acmd_cc
+
+Admin flags required to toggle collisions
+
+Default = 2
+Min = 0
+Max = 2097151
+```
+### ForceLR
+```
+sm_jbfs_acmd_forcelr
+
+Admin flags required to forcibly give last request
+
+Default = 2
+Min = 0
+Max = 2097151
+```
+### ForceFreeday
+```
+sm_jbfs_acmd_forcefreeday
+
+Admin flags required to forcibly give a player freeday
+
+Default = 2
+Min = 0
+Max = 2097151
+```
