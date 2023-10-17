@@ -59,13 +59,163 @@ Default = 300
 Min = 120
 ```
 ### MicBalance
+```
 sm_jbfs_micbalance
 
 Whether to check for guard microphones when autobalancing.
 Plugin automatically logs players who use voice chat to acquire this.
 If sourcebans++ is included, sourcecomms mute status will also be checked (muted = no mic)
+Guards without a microphone are autobalanced before guards with a microphone.
 0 = No
 1 = Yes
 
 Default = 1
 ```
+### MicWarden
+```
+sm_jbfs_micwarden
+
+Whether to check for microphone when assigning warden.
+If yes, guards with no mic will not be randomly assigned warden, and they cannot choose to become warden.
+0 = No
+1 = Yes
+
+Default = 1
+```
+### FireVote
+```
+sm_jbfs_firevote
+
+Enable the firing system, allowing players to fire the warden by popular vote.
+0 = No
+1 = Yes
+
+Default = 1
+```
+### GuardFire
+```
+sm_jbfs_guardfire
+
+If sm_jbfs_firevote = 1, allow guards (non-warden) to participate in the fire vote.
+0 = No
+1 = Yes
+
+Default = 1
+```
+### FireRatio
+```
+sm_jbfs_fireratio
+
+Ratio of eligible players required to fire the Warden.
+If guard firing is enabled, guards count towards the eligible player count
+
+Default = 0.7
+Min = 0.1
+Max = 1.0
+```
+### MarkerTime
+```
+sm_jbfs_markertime
+
+Time in seconds before markers disappear.
+If 0, markers are disabled.
+
+Default = 10.0
+Min = 0.0
+Max = 20.0
+```
+### MarkerRadius
+```
+sm_jbfs_markerradius
+
+Radius, in hammer units, of the warden marker.
+
+Default = 256
+Min = 32
+Max = 512
+```
+### MarkerColor
+```
+sm_jbfs_markercolor
+
+Hex color code to use for the warden marker
+
+Default = FFFFFF (White)
+```
+### RemoveItem1
+```
+sm_jbfs_removeitemone
+
+Remove anything in the item1 slot of all players.
+Note: This does not remove spellbooks/canteens.
+This does not actually seem to do much, therefore this value should be left as 1 unless there is an explicit reason
+0 = No
+1 = Yes
+
+Default = 1
+```
+### RemoveItem2
+```
+sm_jbfs_removeitemtwo
+
+Remove anything in the item2 slot of all players.
+Note: This does not remove spellbooks/canteens.
+This does not actually seem to do much, therefore this value should be left as 1 unless there is an explicit reason
+0 = No
+1 = Yes
+
+Default = 1
+```
+### ReplaceWeapon
+```
+sm_jbfs_replaceweapon
+
+If a weapon is blocked (in the Warday/All sections of the weapons.cfg file), replace the weapon with the stock weapon for that slot.
+0 = No
+1 = Yes
+
+Default = 1
+```
+### RedBuild
+```
+sm_jbfs_redbuild
+
+Which buildings can red engineers build on regular days, given that they have a PDA (removed from weapons.cfg) and they have ammo.
+
+This config is a bit counter. If unfamiliar, simply add the number for each desired building together and set it to that.
+0 = None
+1 = Dispenser
+2 = Teleporter
+4 = Sentry
+
+For example:
+3 = Dispensers & Teleporters
+5 = Diepsners & Sentries
+7 = All 3 buildings
+
+Default = 2
+Min = 0
+Max = 7
+```
+### BlueBuild
+```
+sm_jbfs_bluebuild
+
+Which buildings can blue engineers build on regular days, given that they have a PDA (removed from weapons.cfg) and they have ammo.
+
+This config is a bit counter. If unfamiliar, simply add the number for each desired building together and set it to that.
+0 = None
+1 = Dispenser
+2 = Teleporter
+4 = Sentry
+
+For example:
+3 = Dispensers & Teleporters
+5 = Diepsners & Sentries
+7 = All 3 buildings
+
+Default = 2
+Min = 0
+Max = 7
+```
+
