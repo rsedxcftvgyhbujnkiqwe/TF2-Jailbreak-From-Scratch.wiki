@@ -25,7 +25,7 @@ Weapons defined in this section are completely banned and players will not spawn
 
 If the weapon is in this category, it is deleted and completely removed from the player rather than being dereferenced, and will not be re-added upon picking up ammo. If the `sm_jbfs_replaceweapon` ConVar is set, weapons removed from this category will be replaced by the stock equivalent for their slot.
 ## Default configuration
-```json
+```c++
 "Weapons"
 {
     "Ammo"
