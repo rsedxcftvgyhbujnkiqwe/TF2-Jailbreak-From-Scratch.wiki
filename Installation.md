@@ -1,7 +1,7 @@
 ## Using latest release:
 
 ### Installing the plugin
-1. Head over to the [Releases](https://github.com/rsedxcftvgyhbujnkiqwe/TF2-Jailbreak-From-Scratch/releases) page and download the latest release.
+1. Head over to the [Releases](https://github.com/rsedxcftvgyhbujnkiqwe/TF2-Jailbreak-From-Scratch/releases) page and download the latest JBFS release.
 2. Unzip the release file into your sourcemod folder.
 3. Install the [requirements](#requirements)
 
@@ -24,3 +24,6 @@ Source: [https://github.com/FortyTwoFortyTwo/VScript](https://github.com/FortyTw
 If installed, the mic-checking functionality in the main plugin will include checking for sourcecomms mutes.
 
 Source: [https://github.com/sbpp/sourcebans-pp](https://github.com/sbpp/sourcebans-pp)
+
+## Timeout plugin
+Same process, except download the latest JBFS Timeout release. There are no special requirements or dependencies for the timeout plugin, it will work as long as the main plugin is loaded.
