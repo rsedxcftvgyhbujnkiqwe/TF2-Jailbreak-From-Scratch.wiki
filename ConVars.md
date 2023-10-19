@@ -471,3 +471,26 @@ Default = 2
 Min = 0
 Max = 2097151
 ```
+# JBFS Timeout Commands
+These ConVars are specific to the Timeout plugin, if installed
+## General
+### DatabaseName
+```
+sm_jbfst_database
+
+Name of the database config to use for storing timeouts.
+Configured in databases.cfg.
+
+Default = jbfstimeout
+```
+## Admin Commands
+### Timeout
+```
+sm_jbfst_timeout
+
+Admin flags required to issue timeouts on players.
+
+Default = 2
+Min = 0
+Max = 2097151
+```
