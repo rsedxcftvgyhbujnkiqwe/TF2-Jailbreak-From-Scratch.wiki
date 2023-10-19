@@ -1,4 +1,6 @@
-# Gamemode ConVars
+# JBFS ConVars
+ConVars for the main plugin
+## Gamemode ConVars
 ConVars related to the gamemode. Can be found inside of tf/cfg/sourcemod/JBFS.cfg
 ### BalanceRatio
 ```
@@ -332,7 +334,7 @@ Default = 0
 Min = 0
 Max = 300
 ```
-# Admin ConVars
+## Admin ConVars
 These ConVars are all bit counters for permissioning with the admin commands. If an admin command is forbidden for an admin, it will not show up in the admin warden menu.
 
 See [https://wiki.alliedmods.net/Checking_Admin_Flags_(SourceMod_Scripting)](https://wiki.alliedmods.net/Checking_Admin_Flags_(SourceMod_Scripting)) for the list of admin flag bits.
