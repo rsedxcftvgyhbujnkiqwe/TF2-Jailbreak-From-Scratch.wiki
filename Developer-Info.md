@@ -7,7 +7,7 @@ There is a timeout plugin included in this repo. If you would like to make your 
 The way the guardban system works, is that there is a global bool array in the main plugin which stores whether each currently connected client is guardbanned. **The value is set to false if the player disconnects** so you do not need to handle removing it on player disconnect, otherwise it is completely untouched by the plugin and it is only read. When a player spawns, if they are guardbanned and they spawn as a blue, they are immediately moved to red. 
 
 #### Howto
-The include file `scripting/include/jbfs.inc` contains the natives. As you can see it is very barebones and only seeks to essentially expose the guardban array. All persistent storage, round checking, etc. will have to be done by the third party plugin. The timeout plugin gives an example of how you could use SQL to achieve this.
+The include file `scripting/include/jbfs.inc` contains the natives. As you can see it is very barebones and only seeks to essentially expose the guardban array. All persistent storage, round checking, etc. will have to be done by the third party plugin. The timeout plugin gives an example of how you could use SQL to achieve this, with only the provided natives.
 
 #### JBFS_AddGuardBan
 Given a client index, set their guard ban status to true. Returns true if it was successfully set, returns false if client was already guardbanned.
