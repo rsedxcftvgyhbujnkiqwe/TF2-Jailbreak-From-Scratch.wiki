@@ -334,6 +334,49 @@ Default = 0
 Min = 0
 Max = 300
 ```
+## Warden ConVars
+ConVars that determine what commands the Warden is able to do. If the command is disabled here, it will not appear in the warden menu. These do NOT disable their admin command equivalents.
+### WardenCells
+```
+sm_jbfs_wcmd_cells
+
+Allow the warden to open/close the cell doors
+0 = No
+1 = Yes
+
+Default = 1
+```
+### WardenFriendlyFire
+```
+sm_jbfs_wcmd_ff
+
+Allow the warden to toggle friendly fire
+0 = No
+1 = Yes
+
+Default = 1
+```
+### WardenCollisions
+```
+sm_jbfs_wcmd_ff
+
+Allow the warden to toggle collisions
+0 = No
+1 = Yes
+
+Default = 1
+```
+### WardenMarker
+```
+sm_jbfs_wcmd_marker
+
+Allow the warden to create markers.
+If no, markers are disabled.
+0 = No
+1 = Yes
+
+Default = 1
+```
 ## Admin ConVars
 These ConVars are all bit counters for permissioning with the admin commands. If an admin command is forbidden for an admin, it will not show up in the admin warden menu.
 
