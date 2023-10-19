@@ -1,6 +1,7 @@
-# User Commands
+# JBFS Commands
+These commands are for the main plugin
+## User commands
 These commands are available to all players
-
 ### warden
 ```
 Aliases: 
@@ -97,7 +98,7 @@ Aliases:
 Purpose:
  Open a menu to give a player Last Request
 ```
-# Admin Commands
+## Admin Commands
 These are commands available to admins, based on server configuration
 ### awmenu
 ```
