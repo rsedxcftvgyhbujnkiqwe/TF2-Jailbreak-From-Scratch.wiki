@@ -31,7 +31,7 @@ Aliases:
 Purpose:
  Print the current LR in chat for all players
 ```
-# Warden Commands
+## Warden Commands
 These are commands that become available upon becoming the warden
 ### unwarden
 ```
