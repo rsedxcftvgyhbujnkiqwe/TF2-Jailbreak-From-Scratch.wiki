@@ -203,3 +203,42 @@ Purpose:
 Usage:
  sm_freeday <#userid|name>
 ```
+# Timeout Commands
+These are commands specific to the timeout plugin.
+## User commands
+### timeoutstatus
+```
+Aliases:
+ -sm_timeoutstatus
+Purpose:
+ Display in chat if you have a timeout. If so, displays number of rounds and reason.
+```
+## Admin commands
+### timeout
+```
+Aliases:
+ -sm_timeout
+Purpose:
+ Issue a timeout to the targeted user, optionally with a reason. They will be guard banned for the specified number of rounds.
+Usage:
+ sm_timeout <#userid|name> <rounds> <reason>
+```
+### untimeout
+```
+Aliases:
+ -sm_untimeout
+ -sm_rtimeout
+Purpose:
+ Remove a timeout on the targeted user.
+Usage:
+ sm_untimeout <#userid|name>
+```
+### timeoutstatus
+```
+Aliases:
+ -sm_timeoutstatus
+Purpose:
+ Display timeout status for a specified user
+Usage:
+ -sm_timeoutstatus <#userid|name>
+```
