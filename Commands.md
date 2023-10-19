@@ -204,7 +204,7 @@ Usage:
  sm_freeday <#userid|name>
 ```
 # Timeout Commands
-These are commands specific to the timeout plugin.
+These are commands specific to the timeout plugin, if installed.
 ## User commands
 ### timeoutstatus
 ```
