@@ -106,7 +106,8 @@ Aliases:
  -sm_awm
  -sm_awmenu
 Purpose:
- Open the Admin warden menu, which contains all the admin jailbreak related commands. Only those the admin has access to are displayed.
+ Open the Admin warden menu, which contains all the admin jailbreak related commands. 
+ Only those the admin has access to are displayed.
 ```
 ### forcewarden
 ```
@@ -220,7 +221,8 @@ Purpose:
 Aliases:
  -sm_timeout
 Purpose:
- Issue a timeout to the targeted user, optionally with a reason. They will be guard banned for the specified number of rounds.
+ Issue a timeout to the targeted user, optionally with a reason.
+ They will be guard banned for the specified number of rounds.
 Usage:
  sm_timeout <#userid|name> <rounds> <reason>
 ```
