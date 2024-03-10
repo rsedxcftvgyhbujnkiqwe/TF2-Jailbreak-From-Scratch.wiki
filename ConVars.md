@@ -12,17 +12,6 @@ Default = 0.5 (1:2 blue:red ratio)
 Min = 0.1
 Max = 1.0
 ```
-### TextChannel
-```
-sm_jbfs_textchannel
-
-Default text channel for JBFS Hud text.
-Hud text includes things such as the round timer.
-
-Default = 4
-Min = 0
-Max = 5
-```
 ### GuardCrits
 ```
 sm_jbfs_guardcrits
