@@ -334,6 +334,80 @@ Default = 0
 Min = 0
 Max = 300
 ```
+### AllowSurrender
+```
+sm_jbfs_allowsurrender
+
+Allow prisoners access to the sm_surrender command, which removes their weapons and announces it to chat.
+0 = No
+1 = Yes
+
+Default = 1
+```
+### AimNames
+```
+sm_jbfs_aimnames
+
+Control Guard's ability to see Prisoner names by looking at them.
+0 = No names
+1 = Only warden sees names
+2 = All guards see names
+
+Default = 1
+```
+### AimTime
+```
+sm_jbfs_aimtime
+
+How long a guard must be looking at a player to see their name
+Only relevant if AimNames enabled
+
+Default = 0.25
+Min = 0.0 (instant)
+Max = 5.0
+```
+### AimDistance
+```
+sm_jbfs_aimdistance
+
+How far away guards can see prisoner's names
+Only relevant if AimNames enabled
+
+Default = 1024.0
+Min = 128.0
+Max = 16384.0
+```
+### WeaponSearch
+```
+sm_jbfs_weaponsearch
+
+Allow guards to search prisoners for weapons by holding reload
+0 = No
+1 = Yes
+
+Default = 1
+```
+### WeaponSearchTime
+```
+sm_jbfs_weaponsearchtime
+
+Time required to search for weapons
+
+Default = 3.0
+Min = 0.5
+Max = 5.0
+```
+### WardenLockTime
+```
+sm_jbfs_wardenlocktime
+
+If warden is locked naturally, clamp the round time to this value (in seconds)
+0 = System disabled
+
+Default = 0
+Min = 0
+Max = 300
+```
 ## Warden ConVars
 ConVars that determine what commands the Warden is able to do. If the command is disabled here, it will not appear in the warden menu. These do NOT disable their admin command equivalents.
 ### WardenCells
@@ -471,7 +545,69 @@ Default = 2
 Min = 0
 Max = 2097151
 ```
-# JBFS Timeout Commands
+# JBFS Gangs
+These ConVars are specific to the Gangs plugin, if installed
+### DatabaseName
+```
+sm_jbfsg_database
+
+Name of the database config to use for storing gang data.
+Configured in databases.cfg
+
+Default = jbfsgangs
+```
+### AnnounceGangCreate
+```
+sm_jbfsg_announcegangcreate
+
+Whether to announce to chat when a player creates a gang
+0 = No
+1 = Yes
+
+Default = 1
+```
+### AnnounceGangName
+```
+sm_jbfsg_announcegangname
+
+Whether to announce to chat when a gang changes their name
+0 = No
+1 = Yes
+
+Default = 1
+```
+### GangChat
+```
+sm_jbfsg_gangchat
+
+Enables the Gang Chat feature
+0 = No
+1 = Yes
+
+Default = 1
+```
+### GangMaxSize
+```
+sm_jbfsg_maxgangsize
+
+Maximum number of players allowed in a gang
+Reducing this number will not kick excess members
+
+Default = 12
+Min = 1
+Max = 64
+```
+### GangTags
+```
+sm_jbfsg_gangtags
+
+Enable Gang Tags. Gangs set tags, and they appear in chat in front of names
+0 = No
+1 = Yes
+
+Default = 1
+```
+# JBFS Timeout
 These ConVars are specific to the Timeout plugin, if installed
 ## General
 ### DatabaseName
