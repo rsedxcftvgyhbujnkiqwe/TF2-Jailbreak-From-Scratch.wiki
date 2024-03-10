@@ -53,8 +53,29 @@ First, if this plugin is loaded and vscript integration is enabled, the variable
 #### GetWarden
 The `GetWarden` function is set in the root table. When called, it returns the userid of the current warden, or 0 if there is no warden.
 
-Syntax: `warden = GetWarden()`
+Signature: `int GetWarden()`
 
+Syntax: `warden = GetWarden()`
+#### TakenAmmo
+The `TakenAmmo` function is set in the root table. When called, it indicates to the plugin that a user has taken ammo. This results in actions such as returning banned weapons, removing freeday, and enabling certain attributes like double jumping. If  the only thing desired is removing freeday, instead use `SetRebel`
+
+Signature: `void TakenAmmo(int userid, bool return_weapons)`
+
+If `return_weapons` is false, any banned weapon removed by the plugin that would normally be given back by picking up ammo, will NOT be given back. An example could be the Bonk!
+
+#### SetRebel
+The `SetRebel` function is set in the root table. When called, it indicates to the plugin that a user has rebelled. Currently, the only function this has is removing freeday. Notably, this does NOT consider a user has taken ammo, so any ammo benefits are not given.
+
+Signature: `void SetRebel(int userid)`
+
+If `return_weapons` is false, any weapon removed by the plugin that would normally be given back by picking up ammo, will NOT be given back.
+
+#### IsFreeday
+The `IsFreeday` function is set in the root table. When called, it returns whether the passed userid is a freeday.
+
+Signature: `bool IsFreeday(int userid)`
+
+Syntax: `is_freeday = IsFreeday(userid)`
 ### Game Events
 There are a few events defined that you can hook off of by defining a function named `OnScriptEvent_<event_name>`
 
