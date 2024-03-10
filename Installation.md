@@ -17,7 +17,7 @@ Source: [https://github.com/FlaminSarge/tf2attributes](https://github.com/Flamin
 #### VScript (optional, recommended)
 Plugin by FortyTwoFortyTwo. If installed, this enables the vscript functionality of the main plugin. It creates some calls and functions that maps can access through vscript, in order to mesh better with the plugin and get information that before vscript would have been inaccessible
 
-**This plugin requires a dev version of sourcemod.** Specifically, `1.12.7054` or greater. Any recent stable version after that will work. 
+**The VScript plugin requires a dev version of sourcemod.** Specifically, `1.12.7054` or greater. Any recent stable version after that will work.
 
 Source: [https://github.com/FortyTwoFortyTwo/VScript](https://github.com/FortyTwoFortyTwo/VScript)
 #### Sourcebans++ (optional)
