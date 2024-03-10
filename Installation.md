@@ -25,5 +25,13 @@ If installed, the mic-checking functionality in the main plugin will include che
 
 Source: [https://github.com/sbpp/sourcebans-pp](https://github.com/sbpp/sourcebans-pp)
 
+## Gang plugin
+Same process, except download the latest JBFS Gangs release.
+### Requirements
+#### Chat Processor
+Plugin by drixevel, allows hooking and modifying chat. Required for gang chat and gang tags to function.
+
+Source: [https://github.com/drixevel-dev/chat-processor](https://github.com/drixevel-dev/chat-processor)
+
 ## Timeout plugin
 Same process, except download the latest JBFS Timeout release. There are no special requirements or dependencies for the timeout plugin, it will work as long as the main plugin is loaded.
