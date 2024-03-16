@@ -68,8 +68,6 @@ The `SetRebel` function is set in the root table. When called, it indicates to t
 
 Signature: `void SetRebel(int userid)`
 
-If `return_weapons` is false, any weapon removed by the plugin that would normally be given back by picking up ammo, will NOT be given back.
-
 #### IsFreeday
 The `IsFreeday` function is set in the root table. When called, it returns whether the passed userid is a freeday.
 
