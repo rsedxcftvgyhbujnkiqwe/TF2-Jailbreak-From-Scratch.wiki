@@ -1,3 +1,4 @@
+# Installation
 ## Using latest release:
 
 ### Installing the plugin
@@ -35,3 +36,6 @@ Source: [https://github.com/drixevel-dev/chat-processor](https://github.com/drix
 
 ## Timeout plugin
 Same process, except download the latest JBFS Timeout release. There are no special requirements or dependencies for the timeout plugin, it will work as long as the main plugin is loaded.
+
+# Updating
+If you are updating an existing install, make sure you do not accidentally overwrite your configuration files, located in `addons/sourcemod/configs/jbfs/`. The releases come with some defaults, and will overwrite any existing files you have if you simply drag and drop the folder. Before dropping, remove any config files from your unzipped folder as to preserve your existing configs.
