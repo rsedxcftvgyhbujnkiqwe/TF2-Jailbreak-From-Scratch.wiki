@@ -32,7 +32,7 @@ Same process, except download the latest JBFS Gangs release.
 #### Chat Processor
 Plugin by drixevel, allows hooking and modifying chat. Required for gang chat and gang tags to function.
 
-Source: [https://github.com/drixevel-dev/chat-processor](https://github.com/drixevel-dev/chat-processor)
+Source: [https://github.com/Drixevel-Archive/Chat-Processor](https://github.com/Drixevel-Archive/Chat-Processor)
 
 ## Timeout plugin
 Same process, except download the latest JBFS Timeout release. There are no special requirements or dependencies for the timeout plugin, it will work as long as the main plugin is loaded.
