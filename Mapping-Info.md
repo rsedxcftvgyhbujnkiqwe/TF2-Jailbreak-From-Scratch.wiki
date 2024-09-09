@@ -63,8 +63,8 @@ Signature: `void TakenAmmo(int userid, bool return_weapons)`
 
 If `return_weapons` is false, any banned weapon removed by the plugin that would normally be given back by picking up ammo, will NOT be given back. An example could be the Bonk!
 
-#### SetRebel
-The `SetRebel` function is set in the root table. When called, it indicates to the plugin that a user has rebelled. Currently, the only function this has is removing freeday. Notably, this does NOT consider a user has taken ammo, so any ammo benefits are not given.
+#### RemoveFreeday
+The `RemoveFreeday` function is set in the root table. When called, it causes a player to lose freeday (if they had it). This is useful if there is a secret or some form of map action that _should_ remove a player's freeday, but wouldn't normally be detected as rebelling.
 
 Signature: `void SetRebel(int userid)`
 
