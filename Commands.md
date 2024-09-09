@@ -110,6 +110,7 @@ Aliases:
  -sm_wmute
 Purpose:
  Toggles a server wide mute. During this time, only the Warden's voice will be heard.
+ If configured, Admins will be able to talk during this time as well.
 ```
 ### givelr
 ```
