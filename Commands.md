@@ -2,6 +2,13 @@
 These commands are for the main plugin
 ## User commands
 These commands are available to all players
+### jhelp
+```
+Aliases:
+ -sm_jhelp
+Purpose:
+ Open a help menu for JBFS related commands. Warden related commands are shown if you are currently Warden.
+```
 ### warden
 ```
 Aliases: 
@@ -96,6 +103,13 @@ Aliases:
  -sm_marker
 Purpose:
  Create a Marker where you are looking
+```
+### wmute
+```
+Aliases:
+ -sm_wmute
+Purpose:
+ Toggles a server wide mute. During this time, only the Warden's voice will be heard.
 ```
 ### givelr
 ```
